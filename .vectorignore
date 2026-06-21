@@ -1,0 +1,8 @@
+# Paths excluded from the (future) RAG index.
+# The KB is authored for humans + agent; the RAG export is derived.
+# Method/process files and templates are not project knowledge — don't embed them.
+
+meta/
+README.md
+
+# Keep in the index: map.md, architecture.md, glossary.md, modules/, shared/, insights/
